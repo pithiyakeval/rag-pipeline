@@ -1,0 +1,20 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data files (big PDFs)
+data/docs/*
+!data/docs/README.md
+
+# Vector DB files
+persist/
+
+# Jupyter artifacts
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+langchain
+chromadb
+openai
+pypdf
+python-dotenv
+streamlit 
+tqdm
+langchain-community
+ipykernel
